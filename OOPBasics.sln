@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 16
+VisualStudioVersion = 16.0.35325.158
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OOPBasics", "OOPBasics.csproj", "{B25B61E9-CB0A-4D47-93F8-B71CB5F6B75A}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{B25B61E9-CB0A-4D47-93F8-B71CB5F6B75A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B25B61E9-CB0A-4D47-93F8-B71CB5F6B75A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B25B61E9-CB0A-4D47-93F8-B71CB5F6B75A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B25B61E9-CB0A-4D47-93F8-B71CB5F6B75A}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {C1BB1316-5C05-47A0-85C5-293CD12AC6F8}
+	EndGlobalSection
+EndGlobal
